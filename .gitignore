@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.*
+!.env.example
+storage
+uploads
+*.log
+prisma/migrations/*/migration_lock.toml
+
